@@ -1,0 +1,249 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>var, let, const demo</title>
+</head>
+<body>
+<script>
+// var example
+var a = 5;
+if (true) {
+var a = 100;
+}
+document.write("var value: " + a + "<br>");
+// let example
+let b = 90;
+if (true) {
+let b = 70;
+document.write("let inside block: " + b + "<br>");
+}
+document.write("let outside block: " + b + "<br>");
+// const example
+const c = 50;
+document.write("const value: " + c + "<br>");
+// const with object
+const person = { name: "Alice" };
+person.name = "Rahul";
+document.write("Person name after change: " + person.name + "<br>");
+</script>
+</body>
+</html> -->
+<!-- second -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 2</title>
+</head>
+<body>
+<h2>Primitive Data Types</h2>
+<script>
+let num = 7;
+let str = "Hello JavaScript";
+let bool = true;
+let undef;
+let emptyValue = null;
+let bigNumber = 3141106200612312323200511072001n;
+let uniqueID = Symbol("id");
+document.write("Number: " + typeof num + "<br>");
+document.write("String: " + typeof str + "<br>");
+document.write("Boolean: " + typeof bool + "<br>");
+document.write("Undefined: " + typeof undef + "<br>");
+document.write("Null: " + typeof emptyValue + "<br>");
+document.write("BigInt: " + typeof bigNumber + "<br>");
+document.write("Symbol: " + typeof uniqueID + "<br>");
+</script>
+</body>
+</html> -->
+<!-- THIRD -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 3</title>
+</head>
+<body>
+<h2>Operators Demo</h2>
+<script>
+let a = 5;
+let b = 50;
+let age = 28;
+document.write("Values: a =", a, ", b =", b);
+
+document.write("<br>Comparison Operators<br>");
+document.write("a == b :", a == b);     
+document.write("a != b :", a != b);     
+document.write("a > b  :", a > b);      
+document.write("a < b  :", a < b);      
+document.write("a >= b :", a >= b);     
+document.write("a <= b :", a <= b);     
+
+document.write("<br>Logical Operators<br>");
+let x = true;
+let y = false;
+
+document.write("x && y :", x && y);  
+document.write("x || y :", x || y);  
+document.write("!x     :", !x);      
+
+document.write("<br>Ternary Operator<br>");
+let result = (age >= 18) ? "Eligible to vote" : "Not eligible to vote";
+document.write("Age:", age);
+document.write(result);
+
+</script>
+</body>
+</html> -->
+<!-- fourth -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 4</title>
+</head>
+<body>
+<h2>Control Flow Statements</h2>
+<script>
+let age = 20;
+let choice = 2;
+if (age >= 18) {
+document.write("You are eligible to vote.<br>");
+} else {
+document.write("You are not eligible to vote.<br>");
+}
+document.write("<br>");
+switch(choice) {
+case 1:
+document.write("You selected option 1");
+break;
+case 2:
+document.write("You selected option 2");
+break;
+case 3:
+document.write("You selected option 3");
+break;
+default:
+document.write("Invalid Option");
+}
+</script>
+</body>
+</html> -->
+<!-- fifth -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 5</title>
+</head>
+<body>
+<h2>Looping Statements</h2>
+<script>
+document.write("<b>For Loop:</b><br>");
+for (let i = 1; i <= 4; i++) {
+document.write(i + "<br>");
+}
+document.write("<br><b>While Loop:</b><br>");
+let j = 1;
+while (j <= 4) {
+document.write(j + "<br>");
+j++;
+}
+document.write("<br><b>Do-While Loop:</b><br>");
+let k = 1;
+do {
+document.write(k + "<br>");
+k++;
+} while (k <= 4);
+document.write("<br><b>For-in Loop:</b><br>");
+let student = { name: "Aashi", age: 19, course: "B.E CSE" };
+for (let key in student) {
+document.write(key + " : " + student[key] + "<br>");
+}
+document.write("<br><b>For-of Loop:</b><br>");
+let fruits = ["Apple", "Banana", "Mango"];
+for (let fruit of fruits) {
+  document.write(fruit);
+}
+
+</script>
+</body>
+</html> -->
+<!-- sixth -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 6 - Object Example</title>
+</head>
+<body>
+<h2>Object Creation & Dynamic Properties</h2>
+<script>
+// Object creation
+let student = {
+  name: "Aashi",
+  age: 19,
+  course: "B.E-CSE"
+};
+document.write("Original Object:", student);
+// Property access
+document.write("<br>Accessing Properties<br>");
+document.write("Name:", student.name);        
+document.write("<br>Age:", student["age"]);       
+// Modifying property
+student.age = 20;
+document.write("<br>Updated Age:", student.age);
+// Adding dynamic properties
+document.write("<br>Adding Dynamic Properties<br>");
+student.city = "Chandigarh";           
+student["grade"] = "A";           
+document.write("Updated Object:", student);
+// Accessing dynamic properties
+document.write("<br>City:", student.city);
+document.write("<br>Grade:", student.grade);
+</script>
+</body>
+</html> -->
+<!-- seventh -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 7</title>
+</head>
+<body>
+<h2>Functions & Hoisting</h2>
+<script>
+function greet() {
+return "Hello from Function Declaration";
+}
+const sayHi = function() {
+return "Hello from Function Expression";
+};
+document.write(greet() + "<br>");
+document.write(sayHi());
+</script>
+</body>
+</html> -->
+<!-- eight -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 8 - Arrow Function Example</title>
+</head>
+<body>
+<h2>Arrow Functions & Lexical this</h2>
+<script>
+// Arrow function for addition
+const add = (a, b) => a + b;
+document.write("<b>Addition (10 + 5):</b> " + add(10, 5) + "<br><br>");
+// Object demonstrating lexical 'this'
+let calculator = {
+number1: 20,
+number2: 10,
+showSum: function() {
+setTimeout(() => {
+document.write("<b>Number 1:</b> " + this.number1 + "<br>");
+document.write("<b>Number 2:</b> " + this.number2 + "<br>");
+document.write("<b>Sum using lexical this:</b> " +
+(this.number1 + this.number2));
+}, 1000);
+}
+};
+calculator.showSum();
+</script>
+</body>
+</html>
